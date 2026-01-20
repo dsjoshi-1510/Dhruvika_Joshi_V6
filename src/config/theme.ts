@@ -23,8 +23,8 @@ export const theme = {
   colors: {
     // Strict color palette - consistent, minimal, sophisticated
     palette: {
-      champagne: "#EACEAA",      // Light warm - backgrounds, cards
-      honeyGarlic: "#85431E",   // Medium-dark - buttons, primary actions
+      champagne: "#0e2c35",      // Light warm - backgrounds, cards
+      honeyGarlic: "#533dff",   // Medium-dark - buttons, primary actions
       whiskeySour: "#D39858",    // Medium warm - accents, highlights
       burntCoffee: "#34150F",    // Dark - text primary, borders
       balsamico: "#150C0C",      // Almost black - text emphasis, strong elements
@@ -34,7 +34,7 @@ export const theme = {
     primary: {
       darkest: "#150C0C",        // Balsamico
       dark: "#34150F",           // Burnt Coffee
-      medium: "#85431E",         // Honey Garlic
+      medium: "#7a81bf",         // Honey Garlic
       light: "#D39858",          // Whiskey Sour
       lightest: "#EACEAA",       // Champagne
     },
@@ -42,7 +42,7 @@ export const theme = {
     // Background colors (using palette)
     background: {
       main: "#EACEAA",           // Champagne - main background
-      card: "#FFFFFF",           // Pure white - cards
+      card: "#ffffff",           // Pure white - cards
       muted: "#F5F0EB",          // Very light champagne tint
       overlay: "rgba(234, 206, 170, 0.95)", // Champagne overlay
     },
@@ -71,7 +71,7 @@ export const theme = {
         via: "#D39858",         // Whiskey Sour
         to: "#85431E",          // Honey Garlic
         stops: ["0%", "50%", "100%"],
-        colors: ["#EACEAA", "#D39858", "#85431E"],
+        colors: ["#2b1c0a", "#D39858", "#85431E"],
       },
       card: {
         from: "#FFFFFF",
@@ -154,8 +154,8 @@ export const theme = {
   // ============================================
   shadows: {
     sm: "0 1px 2px 0 rgba(74, 63, 55, 0.05)",
-    md: "0 4px 6px -1px rgba(74, 63, 55, 0.1), 0 2px 4px -1px rgba(74, 63, 55, 0.06)",
-    lg: "0 10px 15px -3px rgba(74, 63, 55, 0.1), 0 4px 6px -2px rgba(74, 63, 55, 0.05)",
+    md: "0 4px 6px -1px rgba(65, 55, 74, 0.1), 0 2px 4px -1px rgba(74, 63, 55, 0.06)",
+    lg: "0 10px 15px -3px rgba(93, 4, 4, 0.1), 0 4px 6px -2px rgba(74, 63, 55, 0.05)",
     xl: "0 20px 25px -5px rgba(74, 63, 55, 0.1), 0 10px 10px -5px rgba(74, 63, 55, 0.04)",
     "2xl": "0 25px 50px -12px rgba(74, 63, 55, 0.25)",
     inner: "inset 0 2px 4px 0 rgba(74, 63, 55, 0.06)",
@@ -292,9 +292,9 @@ export const theme = {
     },
     button: {
       primary: {
-        background: "#85431E",        // Honey Garlic - ALL buttons
+        background: "#111c2d",        // Honey Garlic - ALL buttons
         text: "#FFFFFF",
-        hoverBackground: "#D39858",   // Whiskey Sour on hover
+        hoverBackground: "#b6d7ff",   // Whiskey Sour on hover
         shadow: "xl",
         hoverShadow: "2xl",
       },
@@ -305,13 +305,13 @@ export const theme = {
       },
     },
     navigation: {
-      background: "rgba(234, 206, 170, 0.95)", // Champagne
+      background: "rgba(207, 166, 123, 0.6)", // Champagne
       backdropBlur: "md",
       border: "rgba(52, 21, 15, 0.1)", // Burnt Coffee
       shadow: "sm",
     },
     hero: {
-      backgroundGradient: "linear-gradient(135deg, #EACEAA 0%, #D39858 50%, #85431E 100%)",
+      backgroundGradient: "linear-gradient(135deg, #eaaaaa 0%, #D39858 50%, #85431E 100%)",
       overlayOpacity: 0.3,
       blur: "80px",
     },

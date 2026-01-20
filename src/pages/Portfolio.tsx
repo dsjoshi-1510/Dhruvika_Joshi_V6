@@ -108,6 +108,14 @@ const projects: Project[] = [
     tags: ["Personal", "Creative", "Work in Progress"],
     image: "https://images.unsplash.com/photo-1558655146-364adaf1fcc9?w=800&h=600&fit=crop",
   },
+  {
+    title: "Personal Project Placeholder",
+    description:
+      "This is a placeholder for personal projects. Add your creative work, side projects, or personal initiatives here.",
+    category: "personal",
+    tags: ["Personal", "Creative", "Work in Progress"],
+    image: "https://images.unsplash.com/photo-1558655146-364adaf1fcc9?w=800&h=600&fit=crop",
+  },
 ];
 
 const categories = [
@@ -142,14 +150,14 @@ export default function Portfolio() {
               onClick={() => setActiveCategory(cat.id as ProjectCategory)}
               className="transition-all duration-300 active:scale-95 touch-manipulation text-xs sm:text-sm md:text-base px-3 sm:px-4 py-2 sm:py-2.5 min-h-[40px] sm:min-h-[44px]"
               style={{
-                backgroundColor: activeCategory === cat.id 
-                  ? theme.components.button.primary.background 
+                backgroundColor: activeCategory === cat.id
+                  ? theme.components.button.primary.background
                   : theme.colors.background.card,
-                color: activeCategory === cat.id 
-                  ? theme.colors.text.white 
+                color: activeCategory === cat.id
+                  ? theme.colors.text.white
                   : theme.colors.text.primary,
-                borderColor: activeCategory === cat.id 
-                  ? theme.components.button.primary.background 
+                borderColor: activeCategory === cat.id
+                  ? theme.components.button.primary.background
                   : `${theme.colors.palette.burntCoffee}20`,
                 boxShadow: activeCategory === cat.id ? theme.shadows.md : theme.shadows.sm,
               }}
@@ -177,103 +185,118 @@ export default function Portfolio() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 md:gap-8">
           {filteredProjects.map((project, i) => {
             return (
-            <Card 
-              key={i} 
-              className="overflow-hidden rounded-xl sm:rounded-2xl transition-all duration-300 active:scale-[0.98] hover:-translate-y-2 hover:shadow-2xl fade-in-sequential grainy-subtle"
-              style={{
-                backgroundColor: theme.colors.background.card,
-                borderColor: `${theme.colors.palette.burntCoffee}15`,
-                boxShadow: theme.shadows.lg,
-              }}
-            >
-              <div className="h-40 sm:h-48 overflow-hidden relative group">
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-              </div>
-
-              <CardHeader className="p-4 sm:p-6">
-                <CardTitle className="text-lg sm:text-xl md:text-2xl" style={{ color: theme.colors.text.primary }}>
-                  {project.title}
-                </CardTitle>
-              </CardHeader>
-
-              <CardContent className="p-4 sm:p-6 pt-0">
-                <p className="mb-3 sm:mb-4 text-sm sm:text-base leading-relaxed" style={{ color: theme.colors.text.secondary }}>
-                  {project.description}
-                </p>
-
-                <div className="flex flex-wrap gap-1.5 sm:gap-2 mb-3 sm:mb-4">
-                  {project.tags.map((tag, idx) => (
-                    <Badge 
-                      key={idx}
-                      style={{
-                        backgroundColor: `${theme.colors.palette.champagne}40`,
-                        color: theme.colors.text.primary,
-                        border: `1px solid ${theme.colors.palette.burntCoffee}20`,
-                      }}
-                    >
-                      {tag}
-                    </Badge>
-                  ))}
-                </div>
-
-                <div className="flex flex-col sm:flex-row gap-2">
-                  {project.pdfUrl && (
-                    <Button 
-                      size="sm" 
-                      asChild
-                      className="transition-all duration-300 active:scale-95 touch-manipulation w-full sm:w-auto min-h-[40px] sm:min-h-[36px] text-xs sm:text-sm"
-                      style={{
-                        backgroundColor: theme.components.button.primary.background,
-                        color: theme.colors.text.white,
-                      }}
-                      onMouseEnter={(e) => {
-                        e.currentTarget.style.backgroundColor = theme.components.button.primary.hoverBackground;
-                        e.currentTarget.style.boxShadow = theme.shadows.lg;
-                      }}
-                      onMouseLeave={(e) => {
-                        e.currentTarget.style.backgroundColor = theme.components.button.primary.background;
-                        e.currentTarget.style.boxShadow = 'none';
-                      }}
-                    >
-                      <a href={project.pdfUrl} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center">
-                        <ExternalLink className="h-3 w-3 sm:h-4 sm:w-4 mr-1.5 sm:mr-2" />
-                        View PDF
-                      </a>
-                    </Button>
+              <Card
+                key={i}
+                className="overflow-hidden rounded-xl sm:rounded-2xl transition-all duration-300 active:scale-[0.98] hover:-translate-y-2 hover:shadow-2xl fade-in-sequential grainy-subtle"
+                style={{
+                  backgroundColor: theme.colors.background.card,
+                  borderColor: `${theme.colors.palette.burntCoffee}15`,
+                  boxShadow: theme.shadows.lg,
+                }}
+              >
+                <div className="h-40 sm:h-48 overflow-hidden relative group">
+                  {project.images ? (
+                    <div className="grid grid-cols-2 h-full gap-1">
+                      {project.images.slice(0, 4).map((img, index) => (
+                        <img
+                          key={index}
+                          src={img.src}
+                          alt={img.title}
+                          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                        />
+                      ))}
+                    </div>
+                  ) : (
+                    <img
+                      src={project.image}
+                      alt={project.title}
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    />
                   )}
 
-                  {project.repoUrl && (
-                    <Button 
-                      size="sm" 
-                      variant="secondary" 
-                      asChild
-                      className="transition-all duration-300 active:scale-95 touch-manipulation w-full sm:w-auto min-h-[40px] sm:min-h-[36px] text-xs sm:text-sm"
-                      style={{
-                        backgroundColor: theme.components.button.secondary.background,
-                        color: theme.components.button.secondary.text,
-                        border: `1px solid ${theme.colors.palette.burntCoffee}20`,
-                      }}
-                      onMouseEnter={(e) => {
-                        e.currentTarget.style.backgroundColor = theme.components.button.secondary.hoverBackground;
-                      }}
-                      onMouseLeave={(e) => {
-                        e.currentTarget.style.backgroundColor = theme.components.button.secondary.background;
-                      }}
-                    >
-                      <a href={project.repoUrl} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center">
-                        <Github className="h-3 w-3 sm:h-4 sm:w-4 mr-1.5 sm:mr-2" />
-                        View Code
-                      </a>
-                    </Button>
-                  )}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </div>
-              </CardContent>
-            </Card>
+
+
+                <CardHeader className="p-4 sm:p-6">
+                  <CardTitle className="text-lg sm:text-xl md:text-2xl" style={{ color: theme.colors.text.primary }}>
+                    {project.title}
+                  </CardTitle>
+                </CardHeader>
+
+                <CardContent className="p-4 sm:p-6 pt-0">
+                  <p className="mb-3 sm:mb-4 text-sm sm:text-base leading-relaxed" style={{ color: theme.colors.text.secondary }}>
+                    {project.description}
+                  </p>
+
+                  <div className="flex flex-wrap gap-1.5 sm:gap-2 mb-3 sm:mb-4">
+                    {project.tags.map((tag, idx) => (
+                      <Badge
+                        key={idx}
+                        style={{
+                          backgroundColor: `${theme.colors.palette.champagne}40`,
+                          color: theme.colors.text.primary,
+                          border: `1px solid ${theme.colors.palette.burntCoffee}20`,
+                        }}
+                      >
+                        {tag}
+                      </Badge>
+                    ))}
+                  </div>
+
+                  <div className="flex flex-col sm:flex-row gap-2">
+                    {project.pdfUrl && (
+                      <Button
+                        size="sm"
+                        asChild
+                        className="transition-all duration-300 active:scale-95 touch-manipulation w-full sm:w-auto min-h-[40px] sm:min-h-[36px] text-xs sm:text-sm"
+                        style={{
+                          backgroundColor: theme.components.button.primary.background,
+                          color: theme.colors.text.white,
+                        }}
+                        onMouseEnter={(e) => {
+                          e.currentTarget.style.backgroundColor = theme.components.button.primary.hoverBackground;
+                          e.currentTarget.style.boxShadow = theme.shadows.lg;
+                        }}
+                        onMouseLeave={(e) => {
+                          e.currentTarget.style.backgroundColor = theme.components.button.primary.background;
+                          e.currentTarget.style.boxShadow = 'none';
+                        }}
+                      >
+                        <a href={project.pdfUrl} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center">
+                          <ExternalLink className="h-3 w-3 sm:h-4 sm:w-4 mr-1.5 sm:mr-2" />
+                          View PDF
+                        </a>
+                      </Button>
+                    )}
+
+                    {project.repoUrl && (
+                      <Button
+                        size="sm"
+                        variant="secondary"
+                        asChild
+                        className="transition-all duration-300 active:scale-95 touch-manipulation w-full sm:w-auto min-h-[40px] sm:min-h-[36px] text-xs sm:text-sm"
+                        style={{
+                          backgroundColor: theme.components.button.secondary.background,
+                          color: theme.components.button.secondary.text,
+                          border: `1px solid ${theme.colors.palette.burntCoffee}20`,
+                        }}
+                        onMouseEnter={(e) => {
+                          e.currentTarget.style.backgroundColor = theme.components.button.secondary.hoverBackground;
+                        }}
+                        onMouseLeave={(e) => {
+                          e.currentTarget.style.backgroundColor = theme.components.button.secondary.background;
+                        }}
+                      >
+                        <a href={project.repoUrl} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center">
+                          <Github className="h-3 w-3 sm:h-4 sm:w-4 mr-1.5 sm:mr-2" />
+                          View Code
+                        </a>
+                      </Button>
+                    )}
+                  </div>
+                </CardContent>
+              </Card>
             );
           })}
         </div>

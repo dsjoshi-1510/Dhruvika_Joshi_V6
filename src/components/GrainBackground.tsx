@@ -66,6 +66,9 @@ export default function GrainBackground() {
           top: blobY,
           x: "-50%",
           y: "-50%",
+          willChange: "transform",
+          transform: "translateZ(0)",
+
         }}
       />
 

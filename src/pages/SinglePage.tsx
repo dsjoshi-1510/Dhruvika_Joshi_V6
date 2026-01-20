@@ -47,7 +47,7 @@ const projects: Project[] = [
   {
     title: "Airbnb Integrated Strategic Marketing Plan (ISMP)",
     description:
-      "Developed an end-to-end strategic marketing plan focused on trust, experience consistency, and host professionalization.",
+      "Developed a data-driven marketing strategy focused on host professionalization, verified affordable inventory, and community partnerships to strengthen trust and drive growth. The plan projected $465M in revenue with a 384% ROI over three years (Best-case scenario)",
     category: "strategy",
     tags: ["Platform Strategy", "Brand Experience", "Growth Strategy"],
     image: "/airbnb-cover.jpeg",
@@ -56,7 +56,7 @@ const projects: Project[] = [
   {
     title: "Patagonia Sustainability & Brand Strategy",
     description:
-      "Analyzed Patagonia's sustainability-led brand strategy and long-term brand equity tradeoffs.",
+      "Developed a mission-driven brand strategy for Patagonia focused on refusal as a growth lever, circular consumption, and values-aligned partnerships, balancing sustainability leadership with long-term brand equity and trust.",
     category: "strategy",
     tags: ["Brand Strategy", "Sustainability", "Long-Term Value"],
     image: "/Patagonia.jpeg",
@@ -65,7 +65,7 @@ const projects: Project[] = [
   {
     title: "Oatly Growth Strategy & Financial Scenarios",
     description:
-      "Built best-, base-, and worst-case growth scenarios to evaluate margin and pricing tradeoffs.",
+      "Developed financial modeling and implementation planning for Oatly’s growth strategy, projecting a path to $1B+ in revenue by 2026, gross margin expansion above 30%, and improved operating efficiency through RTD expansion.",
     category: "strategy",
     tags: ["Growth Strategy", "Financial Modeling"],
     image: "/Oatly.jpeg",
@@ -74,16 +74,32 @@ const projects: Project[] = [
   {
     title: "Stella McCartney Sustainable Luxury Strategy",
     description:
-      "Evaluated how sustainability and ethical sourcing coexist with luxury positioning.",
+      "Built an implementation-focused marketing plan for Stella McCartney, evaluating circular fashion pilots, take-back programs, and eco-tech partnerships to support scalable luxury growth while maintaining a 100% animal-free brand model.",
     category: "strategy",
     tags: ["Luxury Strategy", "Sustainable Fashion"],
     image: "/Stellamccartnet.jpeg",
     pdfUrl: "/stella-mccartney-brand-strategy.pdf",
   },
   {
+    title: "ILEM Japan: Junior Brand Strategist",
+    description:
+      "Led brand strategy and partnership initiatives for ILEM, a luxury wellness brand in Japan. Drove campaign execution, community activations, and PR coordination, including celebrity collaborations and café partnerships, translating brand positioning into measurable growth and engagement.",
+    category: "experience",
+    tags: ["Brand Strategy", "Campaign Execution", "Partnerships", "Luxury Wellness"],
+    image: "/ILEM.JPEG",
+  },
+  {
+    title: "Leaf: Audience Insights & Growth Strategy",
+    description:
+      "Developed audience insights and growth strategy for Leaf, an audio memory app, by mapping high-potential use cases and consumer segments. Applied consumer insight, brand strategy, and storytelling to identify expansion opportunities aligned with Leaf’s mission and adoption ease.",
+    category: "experience",
+    tags: ["Audience Insights", "Growth Strategy", "Consumer Research", "Storytelling"],
+    image: "/leaf1.jpeg",
+  },
+  {
     title: "LEGO Marketing Action Plan",
     description:
-      "Designed a structured marketing action plan translating brand strategy into execution.",
+      "Developed a growth-focused brand and innovation strategy for LEGO, building on record 2024 performance of $10.3B in revenue (+13% YoY) and identifying expansion opportunities across adult fans (AFOLs), early childhood products, and hybrid physical-digital play.",
     category: "strategy",
     tags: ["Go-to-Market", "Activation Planning"],
     image:
@@ -91,48 +107,160 @@ const projects: Project[] = [
     pdfUrl: "/lego-marketing-action-plan.pdf",
   },
   {
-    title: "Marketing Analytics: App Growth Drivers",
+    title: "Film Revenue Drivers & Market Analytics",
     description:
-      "Identified key drivers of app adoption using regression and exploratory data analysis.",
+      "Applied OLS and logistic regression to global box-office data (2000–2024) to identify key revenue drivers, genre effects, and factors influencing foreign vs. domestic performance, translating insights into executive-level strategy recommendations.",
     category: "analytics",
-    tags: ["Regression", "EDA", "R"],
+    tags: ["Data Analytics", "Regression Modeling", "Market Strategy"],
     image:
       "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
     repoUrl: "https://github.com/dsjoshi-1510/Marketing-Analytics-Projects",
   },
   {
-    title: "Machine Learning for Yelp Review Sentiment",
+    title: "Customer Segmentation & PCA-Based Marketing Analysis",
     description:
-      "Built and compared ML models to predict sentiment from 95,000 Yelp reviews.",
+      "Built a data-driven customer segmentation framework using clustering and PCA to identify distinct customer groups, quantify differences in spending and channel behavior, and translate insights into targeted marketing and personalization strategies.",
     category: "analytics",
-    tags: ["Machine Learning", "Text Analytics"],
+    tags: ["Customer Analytics", "Clustering", "PCA", "Marketing Strategy"],
     image:
       "https://images.unsplash.com/photo-1556761175-4b46a572b786?w=800&h=600&fit=crop",
     repoUrl: "https://github.com/dsjoshi-1510/Marketing-Analytics-Projects",
   },
   {
-    title: "Partnerships Strategist — Tawkify",
+    title: "Partnerships Strategist: Tawkify (Matchmaking Platform)",
     description:
-      "Blended brand strategy and analytics to guide partnerships and influencer programs.",
+      "Blended brand strategy and analytics to shape partnerships and influencer programs, applying insights from my work at Tawkify to connect creator strategy, audience alignment, and performance data in service of sustainable brand growth.",
     category: "experience",
     tags: ["Partnership Strategy", "Customer Journey"],
     image: "/Tawkify.jpeg",
   },
   {
-    title: "AIESEC Global Exchange — Egypt",
+    title: "AIESEC Global Exchange: Egypt (Global Exchange Volunteer)",
     description:
       "Studied tourism through on-ground immersion, cultural research, and consumer observation.",
     category: "experience",
     tags: ["Consumer Insight", "Cultural Research"],
-    image: "/Egypt.jpg",
+    image: "/Pyramid.jpg",
   },
   {
-    title: "Personal Project Placeholder",
+    title: "Write-Ups & Visual Reflections",
     description:
-      "This is a placeholder for personal projects. Add your creative work, side projects, or personal initiatives here.",
+      "Short-form visual essays exploring memory, healing, grief, and how I see the world.",
     category: "personal",
-    tags: ["Personal", "Creative", "Work in Progress"],
-    image: "https://images.unsplash.com/photo-1558655146-364adaf1fcc9?w=800&h=600&fit=crop",
+    tags: ["Writing", "Visual Essays", "Personal"],
+
+    image:
+      "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&h=800&fit=crop",
+
+    writeups: [
+      {
+        title: "You Are Free",
+        image:
+          "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&h=800&fit=crop",
+        text: `You are free, choose who you wish to be~
+
+The child of those who wither in intoxication grows up
+abstinent for life
+An endless pursuit of healing your inner child
+Hands that were once whacked with rulers
+Hold the world softer than clouds today
+Tiny feet that weren’t allowed to run
+Can’t help but gallop at every chance they get once grown
+Eyes that were restrained from causing a scene with tears…
+now flood with tears, tears of joy and gratitude
+without holding back`
+      },
+      {
+        title: "I See Light",
+        image:
+          "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&h=800&fit=crop",
+        text: `//Looking through my gallery,
+I feel like I’m flipping through the story of my life.
+Only, each word and each visual holds a different narrative for every one of us.
+
+How comical and profound it is—to see things that nobody else can,
+And for this to be everybody’s reality and unreality, all at once.
+
+But for now, let me give you a glimpse of how my eyes see.
+Their vision is a bit blurry without glasses,
+Yet they work hard—like an old, old gardener
+Who, despite the aging pain, tends to his job with unwavering passion.
+
+I see differently.
+I see things you never show anyone.
+I see beyond your skin—
+your ugliest flaws,
+your intolerable sounds,
+your quietest cries.
+But beneath it all, I see light.`
+      },
+      {
+        title: "After Effects",
+        image:
+          "https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=1200&h=800&fit=crop",
+        text: `After effects//
+
+I grew up in the blink of an eye
+Watching people lose people they love,
+Coping with the crippling pain
+Bound to the merciless passage of time
+
+I’ve come to realise that while passing of loved ones is undeniably painful
+The greatest loss remains losing oneself while still alive`
+      }
+    ]
+  },
+
+  {
+    title: "Paintings & Visual Explorations",
+    description:
+      "A personal collection of watercolor and mixed-media paintings exploring abstraction, emotion, and nature.",
+    category: "personal",
+    tags: ["Art", "Painting", "Watercolor", "Personal"],
+
+    // 👇 REQUIRED for the card to show an image
+    image: "/painting-marble.jpg",
+
+    // 👇 Used inside modal / detail view
+    images: [
+      {
+        src: "/painting-marble.jpg",
+        title: "Molten Silence",
+        subtitle: "Abstract · Mixed Media",
+        description:
+          "An abstract exploration of movement and depth using fluid textures and metallic tones."
+      },
+      {
+        src: "/painting-eyes.jpg",
+        title: "Observed",
+        subtitle: "Expression · Color Study",
+        description:
+          "A bold study of perception and emotion through repetitive, vibrant eye forms."
+      },
+      {
+        src: "/painting-waves.jpg",
+        title: "Restless Tide",
+        subtitle: "Watercolor · Seascape",
+        description:
+          "A moody seascape capturing motion, wind, and the quiet chaos of waves."
+      },
+      {
+        src: "/painting-marsh.jpg",
+        title: "Stillness",
+        subtitle: "Watercolor · Landscape",
+        description:
+          "A calm river scene reflecting balance, silence, and soft natural gradients."
+      }
+    ]
+  },
+
+  {
+    title: "AIESEC Global Exchange: Egypt (Global Exchange Volunteer)",
+    description:
+      "Studied tourism through on-ground immersion, cultural research, and consumer observation.",
+    category: "personal",
+    tags: ["Consumer Insight", "Cultural Research"],
+    image: "/public/Pyramid.jpg",
   },
 ];
 
@@ -296,12 +424,12 @@ export default function SinglePage() {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const [activeCategory, setActiveCategory] = useState<ProjectCategory>("all");
   const portfolioScrollRef = useRef<HTMLDivElement>(null);
-  
+
   // Scroll animations for sections
   const aboutRef = useScrollAnimation({ threshold: 0.2, triggerOnce: true });
   const portfolioRef = useScrollAnimation({ threshold: 0.1, triggerOnce: true });
   const resumeRef = useScrollAnimation({ threshold: 0.2, triggerOnce: true });
-  
+
   // Canvas animation for hero section
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -407,10 +535,10 @@ export default function SinglePage() {
     <div className="min-h-screen" onMouseMove={handleMouseMove}>
       {/* Textured Spotlight Background - Primary Background Effect */}
       <GrainBackground />
-      
+
       {/* Dynamic Scroll Background Effects - Commented out to prioritize GrainBackground */}
       {/* <ScrollBackground /> */}
-      
+
       {/* Section Tracker - Persistent Visual Element */}
       <SectionTracker />
 
@@ -420,7 +548,7 @@ export default function SinglePage() {
       <section
         id="home"
         className="relative min-h-screen flex items-center justify-center overflow-hidden"
-        // className="relative min-h-screen flex items-center justify-center overflow-hidden grainy-texture texture-organic" // Previous textures commented out
+      // className="relative min-h-screen flex items-center justify-center overflow-hidden grainy-texture texture-organic" // Previous textures commented out
       >
         {/* Canvas gradient background commented out to show GrainBackground */}
         {/* <canvas
@@ -650,9 +778,9 @@ export default function SinglePage() {
         className={`min-h-screen pt-12 sm:pt-16 pb-12 sm:pb-16 md:pb-20 section-transition ${
           // grainy-subtle texture-paper // Previous textures commented out
           aboutRef.isVisible ? "scroll-fade-in visible" : "scroll-fade-in"
-        }`}
+          }`}
         style={{ backgroundColor: "transparent", zIndex: 1, position: "relative" }}
-        // backgroundColor: theme.colors.background.main // Removed brown background to show GrainBackground
+      // backgroundColor: theme.colors.background.main // Removed brown background to show GrainBackground
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="text-center mb-8 sm:mb-10 md:mb-12 fade-in-sequential">
@@ -671,15 +799,28 @@ export default function SinglePage() {
                     </p>
 
                     <p className="text-base sm:text-lg leading-relaxed">
-                      Whether I am scaling partnerships, shaping brand narratives, or
-                      solving complex problems through data and creativity, I am drawn
-                      to work that feels alive. I enjoy building things that move with
-                      purpose, resonate deeply, and create real impact. My approach to
-                      brand strategy is rooted in cohesion. I focus on how a brand
-                      thinks, speaks, and shows up across every touchpoint,
-                      translating insight and analytics into clear positioning,
-                      resonant storytelling, and meaningful consumer experiences.
+                      Whether I am scaling partnerships, shaping{" "}
+                      <span className="font-semibold text-neutral-900">
+                        brand narratives
+                      </span>
+                      {" "}or solving complex problems through{" "}
+                      <span className="font-semibold text-neutral-900">
+                        data and creativity
+                      </span>
+                      , I am drawn to work that feels alive.
                     </p>
+                    <blockquote className="my-10 pl-6 border-l-2 border-neutral-300 text-lg sm:text-xl italic text-neutral-800">
+                      “I believe great brand strategy lives in cohesion..where thinking, voice, and presence align across every experience.”
+                    </blockquote>
+
+                    <p className="text-base sm:text-lg leading-relaxed">
+                      I enjoy building things that move with purpose, resonate deeply,
+                      and create real impact. My approach to brand strategy is rooted in
+                      cohesion. I focus on translating insight and analytics into clear
+                      positioning, resonant storytelling, and meaningful consumer
+                      experiences.
+                    </p>
+
 
                     <p className="text-base sm:text-lg leading-relaxed">
                       I do my best work in collaborative environments with sharp,
@@ -688,14 +829,13 @@ export default function SinglePage() {
                       new ideas. I spend time creative writing, experimenting with
                       paint, exploring new places, and hiking my way into fresh
                       perspective, usually with a book nearby and coffee close at
-                      hand. Curiosity, creativity, and intention guide how I work and
-                      how I move through the world.
+                      hand. Curiosity, creativity, and intention guide how I move through the world.
                     </p>
                   </div>
                 </div>
 
                 <div className="w-full md:col-span-4 fade-in-sequential order-1 md:order-2 flex justify-center md:justify-end">
-                  <div className="md:sticky md:top-24 w-32 h-32 sm:w-40 sm:h-40 md:w-full max-w-[200px]">
+                  <div className="md:sticky md:top-24 w-full max-w-sm sm:max-w-md lg:max-w-lg">
                     <div className="relative group">
                       <div
                         className="absolute inset-0 rounded-xl sm:rounded-2xl blur-xl opacity-40 group-hover:opacity-60 transition-opacity duration-500"
@@ -704,7 +844,7 @@ export default function SinglePage() {
                         }}
                       />
                       <img
-                        src="/Childhood.jpg"
+                        src="/Kid photo.PNG"
                         alt="A childhood photo of Dhruvika"
                         className="relative w-full aspect-square object-cover rounded-xl sm:rounded-2xl shadow-xl ring-2 ring-white/50"
                         style={{
@@ -712,10 +852,10 @@ export default function SinglePage() {
                         }}
                         onError={(e) => {
                           const target = e.target as HTMLImageElement;
-                          if (target.src.includes("Childhood.jpg")) {
-                            target.src = "/childhood.jpg";
-                          } else if (target.src.includes("childhood.jpg")) {
-                            target.src = "/Childhood.JPG";
+                          if (target.src.includes("Kid photo.PNG")) {
+                            target.src = "/Kid photo.PNG";
+                          } else if (target.src.includes("Kid photo.PNG")) {
+                            target.src = "/Kid photo.PNG";
                           }
                         }}
                         loading="eager"
@@ -838,7 +978,7 @@ export default function SinglePage() {
             </div>
           </section>
         </div>
-      </section>
+      </section >
 
       {/* Section Divider - About to Portfolio - Removed brown dividers */}
       {/* <SectionDivider variant="curve" flip height="lg" /> */}
@@ -852,9 +992,9 @@ export default function SinglePage() {
         className={`min-h-screen pt-12 sm:pt-16 pb-12 sm:pb-16 md:pb-20 section-transition ${
           // grainy-subtle texture-canvas // Previous textures commented out
           portfolioRef.isVisible ? "scroll-fade-in visible" : "scroll-fade-in"
-        }`}
+          }`}
         style={{ backgroundColor: "transparent", zIndex: 1, position: "relative" }}
-        // backgroundColor: theme.colors.background.main // Removed brown background to show GrainBackground
+      // backgroundColor: theme.colors.background.main // Removed brown background to show GrainBackground
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="text-center mb-8 sm:mb-10 md:mb-12">
@@ -993,13 +1133,35 @@ export default function SinglePage() {
                   }}
                 >
                   <div className="h-48 sm:h-56 overflow-hidden relative group">
-                    <img
-                      src={project.image}
-                      alt={project.title}
-                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                    />
+                    {("images" in project && Array.isArray((project as any).images)) ? (
+                      <div className="grid grid-cols-4 h-full gap-1">
+
+                        {(project as any).images.slice(0, 4).map((img: any, index: number) => (
+                          <img
+                            key={index}
+                            src={img.src}
+                            alt={img.title}
+                            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                          />
+                        ))}
+                      </div>
+                    ) : (
+                      <img
+                        src={project.image}
+                        alt={project.title}
+                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                      />
+                    )}
+
                     <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+
+                    {("images" in project) && (
+                      <span className="absolute bottom-2 right-2 text-[10px] bg-black/60 text-white px-2 py-1 rounded">
+                        View Gallery
+                      </span>
+                    )}
                   </div>
+
 
                   <CardHeader className="p-4 sm:p-6">
                     <CardTitle className="text-lg sm:text-xl md:text-2xl" style={{ color: theme.colors.text.primary }}>
@@ -1027,6 +1189,17 @@ export default function SinglePage() {
                         </Badge>
                       ))}
                     </div>
+                    {project.title === "Write-Ups & Visual Reflections" && (
+                      <a
+                        href="https://www.instagram.com/tinyjoshii"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 text-sm font-semibold text-neutral-800 hover:text-neutral-600 transition-colors"
+                      >
+                        Read on Instagram →
+                      </a>
+                    )}
+
 
                     <div className="flex flex-col sm:flex-row gap-2">
                       {project.pdfUrl && (
@@ -1106,9 +1279,9 @@ export default function SinglePage() {
         className={`min-h-screen pt-12 sm:pt-16 pb-12 sm:pb-16 md:pb-20 section-transition ${
           // grainy-subtle texture-fabric // Previous textures commented out
           resumeRef.isVisible ? "scroll-fade-in visible" : "scroll-fade-in"
-        }`}
+          }`}
         style={{ backgroundColor: "transparent", zIndex: 1, position: "relative" }}
-        // backgroundColor: theme.colors.background.main // Removed brown background to show GrainBackground
+      // backgroundColor: theme.colors.background.main // Removed brown background to show GrainBackground
       >
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
           <div className="text-center mb-10 sm:mb-12 md:mb-16">
@@ -1116,7 +1289,7 @@ export default function SinglePage() {
               Resume
             </h1>
             <p className="text-sm sm:text-base md:text-lg mb-6 sm:mb-7 md:mb-8 px-2 leading-relaxed fade-in-sequential" style={{ color: theme.colors.text.secondary }}>
-              Experience, education, and leadership — presented clearly.
+              Experience, education, and leadership.
             </p>
 
             <Button
@@ -1160,9 +1333,8 @@ export default function SinglePage() {
                 return (
                   <div
                     key={index}
-                    className={`relative flex items-start md:items-center fade-in-sequential ${
-                      isEven ? "md:flex-row" : "md:flex-row-reverse"
-                    }`}
+                    className={`relative flex items-start md:items-center fade-in-sequential ${isEven ? "md:flex-row" : "md:flex-row-reverse"
+                      }`}
                   >
                     <div className="relative z-10 flex-shrink-0 md:absolute md:left-1/2 md:transform md:-translate-x-1/2">
                       <div
@@ -1181,11 +1353,10 @@ export default function SinglePage() {
                     </div>
 
                     <div
-                      className={`flex-1 ml-4 sm:ml-5 md:ml-0 transition-all duration-300 active:scale-[0.98] ${
-                        isEven
-                          ? "md:pr-8 lg:pr-12 md:mr-auto md:max-w-[calc(50%-60px)]"
-                          : "md:pl-8 lg:pl-12 md:ml-auto md:max-w-[calc(50%-60px)]"
-                      }`}
+                      className={`flex-1 ml-4 sm:ml-5 md:ml-0 transition-all duration-300 active:scale-[0.98] ${isEven
+                        ? "md:pr-8 lg:pr-12 md:mr-auto md:max-w-[calc(50%-60px)]"
+                        : "md:pl-8 lg:pl-12 md:ml-auto md:max-w-[calc(50%-60px)]"
+                        }`}
                     >
                       <Card
                         className="rounded-xl sm:rounded-2xl border-2 hover:shadow-xl transition-all duration-300"
@@ -1262,6 +1433,6 @@ export default function SinglePage() {
           </div>
         </div>
       </section>
-    </div>
+    </div >
   );
 }
